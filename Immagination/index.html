@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <div class="portal" onclick="enterPortal()">
+            <div class="portal-inner">
+                <div class="book-icon">📚</div>
+            </div>
+        </div>
+        
+        <h1 class="main-title">Welcome to Your Literary World</h1>
+        <p class="subtitle">Where every page opens a door to infinite possibilities</p>
+        
+        <div class="content-section">
+            <h2 class="section-title">✨ The Magic of Reading</h2>
+            <p class="section-text">
+                Step into a realm where words dance off pages and stories come alive. Reading isn't just about books—it's about discovering who you are through the eyes of countless characters, exploring worlds that exist only in imagination, and finding pieces of your soul scattered across different narratives.
+            </p>
+        </div>
+        
+        <div class="book-grid">
+            <div class="book-card" onclick="animateCard(this)">
+                <span class="book-emoji">🌙</span>
+                <h3 class="book-title">Midnight Adventures</h3>
+                <p class="book-description">Dive into tales that unfold under starlit skies, where mystery and magic intertwine</p>
+            </div>
+            
+            <div class="book-card" onclick="animateCard(this)">
+                <span class="book-emoji">💫</span>
+                <h3 class="book-title">Dreamy Escapes</h3>
+                <p class="book-description">Float away to ethereal worlds where dreams become reality and reality becomes extraordinary</p>
+            </div>
+            
+            <div class="book-card" onclick="animateCard(this)">
+                <span class="book-emoji">🌸</span>
+                <h3 class="book-title">Heart & Soul</h3>
+                <p class="book-description">Discover stories that speak to your heart and illuminate the depths of human emotion</p>
+            </div>
+        </div>
+        
+        <div class="quotes-carousel">
+            <div class="quote active">
+                <p>"A reader lives a thousand lives before he dies. The man who never reads lives only one."</p>
+                <p class="quote-author">— George R.R. Martin</p>
+            </div>
+            <div class="quote">
+                <p>"Books are a uniquely portable magic."</p>
+                <p class="quote-author">— Stephen King</p>
+            </div>
+            <div class="quote">
+                <p>"I have always imagined that Paradise will be a kind of library."</p>
+                <p class="quote-author">— Jorge Luis Borges</p>
+            </div>
+        </div>
+        
+        <div class="content-section">
+            <h2 class="section-title">🏛️ Your Gateway Awaits</h2>
+            <p class="section-text">
+                Every great reader knows that a library is more than a building—it's a sanctuary of infinite possibilities. Click below to discover your local library, where countless adventures wait on every shelf, where quiet corners hold the promise of new worlds, and where your next favorite story is just waiting to find you.
+            </p>
+        </div>
+        
+        <a href="https://www.worldcat.org/libraries" target="_blank" class="library-button">
+            🏛️ Find Your Local Library
+        </a>
+        
+        <div class="content-section">
+            <h2 class="section-title">🌟 Why Reading Transforms You</h2>
+            <p class="section-text">
+                Reading is the closest thing we have to telepathy—connecting minds across time and space. It builds empathy by letting you walk in countless shoes, expands your vocabulary and imagination, reduces stress, and creates a deeper understanding of the world. Every book you read becomes part of your story, shaping the person you're becoming.
+            </p>
+        </div>
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>
